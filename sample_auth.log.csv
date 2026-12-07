@@ -1,0 +1,9 @@
+timestamp,username,source_ip,event
+2026-12-06T09:00:00Z,alice,192.0.2.10,failed_login
+2026-12-06T09:01:00Z,alice,192.0.2.10,failed_login
+2026-12-06T09:02:00Z,bob,192.0.2.10,failed_login
+2026-12-06T09:03:00Z,alice,192.0.2.10,failed_login
+2026-12-06T09:04:00Z,alice,192.0.2.10,failed_login
+2026-12-06T09:05:00Z,alice,192.0.2.10,failed_login
+2026-12-06T02:15:00Z,carol,198.51.100.25,successful_login
+2026-12-06T11:20:00Z,dave,203.0.113.8,account_locked
